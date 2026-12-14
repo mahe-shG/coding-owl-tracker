@@ -1,0 +1,2 @@
+// Reserved for future Prisma DB schema / migrations when connecting a live backend.
+// Currently Coding Owl operates in localStorage-backed mock mode via src/lib/api-client.ts.
